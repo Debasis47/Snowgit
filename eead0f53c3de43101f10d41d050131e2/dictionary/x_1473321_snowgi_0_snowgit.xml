@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="8a1e0f93c3de43101f10d41d0501316f" extends="task" label="SNOWGit" max_length="40" name="x_1473321_snowgi_0_snowgit" type="collection"/>
+</database>
